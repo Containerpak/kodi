@@ -4,7 +4,7 @@
   "name": "Kodi",
   "description": "Play and organize movies, music, television and photos.",
   "version": "21.3",
-  "image": "ghcr.io/containerpak/kodi@sha256:8b5d32123031f1665d46520ef40738e08ef4612c5590ca60c198037120338670",
+  "image": "ghcr.io/containerpak/kodi@sha256:cd712ec88f2708d609d61fc72377090b18b67c64de91bd6fde4547ca966a9404",
   "binaries": [
     "/usr/bin/kodi"
   ],
